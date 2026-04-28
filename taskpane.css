@@ -1,0 +1,238 @@
+/* ── Reset ──────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── Base ───────────────────────────────────────────────────────────────── */
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #201f1e;
+  background: #ffffff;
+  line-height: 1.4;
+}
+
+.container {
+  padding: 16px;
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────── */
+header {
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #edebe9;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-icon {
+  font-size: 26px;
+  line-height: 1;
+}
+
+h1 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #323130;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #605e5c;
+  margin-top: 2px;
+}
+
+/* ── Buttons ────────────────────────────────────────────────────────────── */
+.btn-primary {
+  width: 100%;
+  padding: 10px 16px;
+  background: #0078d4;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-primary:hover  { background: #106ebe; }
+.btn-primary:active { background: #005a9e; }
+
+.btn-secondary {
+  width: 100%;
+  padding: 8px 16px;
+  background: transparent;
+  color: #0078d4;
+  border: 1px solid #0078d4;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  margin-top: 14px;
+  transition: background 0.15s;
+}
+
+.btn-secondary:hover { background: #f0f6ff; }
+
+/* ── Loading ────────────────────────────────────────────────────────────── */
+.loading-state {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 0;
+  color: #605e5c;
+  font-size: 13px;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #edebe9;
+  border-top-color: #0078d4;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Error ──────────────────────────────────────────────────────────────── */
+.error-state {
+  padding: 10px 12px;
+  background: #fde7e9;
+  border-radius: 4px;
+  color: #a4262c;
+  margin: 12px 0;
+  font-size: 13px;
+}
+
+/* ── Email meta ─────────────────────────────────────────────────────────── */
+.email-meta {
+  background: #f3f2f1;
+  border-radius: 4px;
+  padding: 10px 12px;
+  margin: 12px 0;
+}
+
+.email-meta-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.email-meta-row:last-child { margin-bottom: 0; }
+
+.meta-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #605e5c;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  min-width: 50px;
+  padding-top: 2px;
+  flex-shrink: 0;
+}
+
+.meta-value {
+  font-size: 13px;
+  color: #323130;
+  word-break: break-word;
+}
+
+.meta-subject { font-weight: 500; }
+
+/* ── Results header ─────────────────────────────────────────────────────── */
+.results-header {
+  margin-bottom: 10px;
+}
+
+.task-count-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #605e5c;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ── Urgency sections ───────────────────────────────────────────────────── */
+.urgency-section {
+  margin-bottom: 16px;
+}
+
+.urgency-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.urgency-badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 12px;
+}
+
+.count-chip {
+  font-size: 11px;
+  font-weight: 600;
+  background: #edebe9;
+  color: #605e5c;
+  border-radius: 10px;
+  padding: 1px 8px;
+}
+
+/* ── Task cards ─────────────────────────────────────────────────────────── */
+.task-card {
+  background: #faf9f8;
+  border: 1px solid #edebe9;
+  border-left: 3px solid transparent;
+  border-radius: 0 4px 4px 0;
+  padding: 9px 12px;
+  margin-bottom: 6px;
+}
+
+.task-card:last-child { margin-bottom: 0; }
+
+.task-text {
+  font-size: 13px;
+  color: #201f1e;
+  line-height: 1.45;
+  margin-bottom: 4px;
+}
+
+.task-signal {
+  font-size: 11px;
+  color: #8a8886;
+}
+
+/* ── Empty state ────────────────────────────────────────────────────────── */
+.empty-state {
+  text-align: center;
+  padding: 28px 16px 16px;
+}
+
+.empty-icon {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.empty-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 5px;
+}
+
+.empty-sub {
+  font-size: 13px;
+  color: #605e5c;
+  line-height: 1.5;
+}
+
+/* ── Utility ────────────────────────────────────────────────────────────── */
+.hidden { display: none !important; }
